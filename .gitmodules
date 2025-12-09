@@ -1,3 +1,6 @@
 [submodule "lib/forge-std"]
 	path = lib/forge-std
 	url = https://github.com/foundry-rs/forge-std
+[submodule "lib/rheo-solidity"]
+	path = lib/size-solidity
+	url = https://github.com/rheo-xyz/rheo-solidity
